@@ -1,0 +1,10 @@
+[package]
+name = "pingora-it"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+pingora = { version = "0.5", features = ["proxy"] }
+tokio = { version = "1", features = ["full"] }
+dashmap = "5.5"           # 并发 HashMap
+governor = "0.6"          # 令牌桶算法
