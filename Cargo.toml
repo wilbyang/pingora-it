@@ -5,6 +5,7 @@ edition = "2024"
 
 [dependencies]
 pingora = { version = "0.5", features = ["proxy"] }
+pingora-limits = "0.5.0" # Rate limiting
 tokio = { version = "1", features = ["full"] }
-dashmap = "5.5"           # 并发 HashMap
-governor = "0.6"          # 令牌桶算法
+async-trait = "0.1"       # async trait support
+once_cell = "1.19.0"      # Static variables
